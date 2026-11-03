@@ -1,1 +1,0 @@
-# jgufuri proeqtebis chabareba
